@@ -301,18 +301,28 @@ html,body{overflow-x:hidden;max-width:100%}
 
 
 
-/* Fix Solomun lead + 2x2 grid & Studio 09 (v2) */
-#solomon .solgrid.sol-lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%}
+
+/* Fix Solomun lead + 2x2 grid & Enlarged Video Thumbnails (v3) */
+#solomon .solgrid.sol-lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%}
 #solomon .solcard{min-width:0;width:100%}
 #solomon .solcard.lead{grid-column:1 / -1}
-#solomon .solcard .ph.vid{aspect-ratio:auto!important;width:100%!important;height:175px;max-height:185px;overflow:hidden;border-radius:10px;position:relative;border:1px solid #262626;background:#0e0e0e}
-#solomon .solcard.lead .ph.vid{height:230px;max-height:245px}
-#solomon .solcard .ph.vid .phbtn{width:100%;height:100%;display:block;padding:0;border:0;background:transparent}
+#solomon .solcard .ph.vid{aspect-ratio:auto!important;width:100%!important;height:260px;max-height:none;overflow:hidden;border-radius:12px;position:relative;border:1px solid #262626;background:#0e0e0e}
+#solomon .solcard.lead .ph.vid{height:360px;max-height:none}
+#solomon .solcard .ph.vid .phbtn{width:100%;height:100%;display:block;padding:0;border:0;background:transparent;cursor:pointer}
 #solomon .solcard .ph.vid img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+#photos .vgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%}
+#photos .vgrid .vcard{min-width:0;width:100%}
+#photos .vgrid .vcard:first-child{grid-column:auto}
+#photos .ph.vid.djclip,#photos .vgrid .vcard:first-child .ph.vid.djclip{aspect-ratio:auto!important;width:100%!important;height:260px;max-height:none;overflow:hidden;border-radius:12px;position:relative;border:1px solid #262626;background:#0e0e0e}
+#photos .ph.vid.djclip .phbtn{width:100%;height:100%;display:block;padding:0;border:0;background:transparent;cursor:pointer}
+#photos .ph.vid.djclip img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+#lbmedia video{max-width:100%;max-height:74vh;width:auto;height:auto;border-radius:10px;background:#000;display:block;margin:0 auto}
 @media (max-width:640px){
   #solomon .solgrid.sol-lead{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  #solomon .solcard .ph.vid{height:135px;max-height:145px}
-  #solomon .solcard.lead .ph.vid{height:180px;max-height:190px}
+  #solomon .solcard .ph.vid{height:210px}
+  #solomon .solcard.lead .ph.vid{height:260px}
+  #photos .vgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #photos .ph.vid.djclip,#photos .vgrid .vcard:first-child .ph.vid.djclip{height:210px}
 }
 </style>  <meta name="description" content="Official DJ Press Kit for Arron Whall — UK-based Indie Dance, Tech House & Hypnotic Melodic Techno artist." />
   <meta property="og:title" content="Arron Whall — Official DJ Press Kit" />
@@ -663,25 +673,49 @@ html,body{overflow-x:hidden;max-width:100%}
 
 <script>
 (function(){
-  var lb=document.getElementById('lb'), media=document.getElementById('lbmedia'), cap=document.getElementById('lbcap'), dl=document.getElementById('lbdl'), g=document.getElementById('lbg');
-  var IMG='https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A', VID='https://drive.google.com/drive/folders/1LjrO7ftFF5kwrHZiWzTiytEiVI4Xv6IC';
+  var lb=document.getElementById("lb"), media=document.getElementById("lbmedia"), cap=document.getElementById("lbcap"), dl=document.getElementById("lbdl"), g=document.getElementById("lbg");
+  var IMG="https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A", VID="https://drive.google.com/drive/folders/1LjrO7ftFF5kwrHZiWzTiytEiVI4Xv6IC";
   function open(b){
-    var full=b.getAttribute('data-full'), file=b.getAttribute('data-file'), kind=b.getAttribute('data-kind'), alt=b.getAttribute('data-alt')||'';
-    media.innerHTML='';
-    if(b.getAttribute('data-video')){ var v=document.createElement('video'); v.src=full; v.controls=true; v.playsInline=true; v.preload='metadata'; var im=b.querySelector('img'); if(im) v.poster=im.src; media.appendChild(v); }
-    else { var i=document.createElement('img'); i.src=full; i.alt=alt; media.appendChild(i); }
-    cap.textContent=alt+' \u00b7 '+file;
-    dl.href=full; dl.setAttribute('download', file);
-    g.href = kind==='videos' ? VID : IMG;
-    g.textContent = kind==='videos' ? 'Open full Google Drive video collection \u2197' : 'Open full Google Drive image collection \u2197';
-    lb.classList.add('open'); document.body.style.overflow='hidden';
+    var full=b.getAttribute("data-full"), file=b.getAttribute("data-file"), kind=b.getAttribute("data-kind"), alt=b.getAttribute("data-alt")||"";
+    media.innerHTML="";
+    if(b.getAttribute("data-video")){
+      var v=document.createElement("video");
+      v.controls=true;
+      v.playsInline=true;
+      v.setAttribute("playsinline","");
+      v.setAttribute("webkit-playsinline","");
+      v.preload="auto";
+      v.autoplay=true;
+      var im=b.querySelector("img");
+      if(im) v.poster=im.src;
+      var s=document.createElement("source");
+      s.src=full;
+      s.type="video/mp4";
+      v.appendChild(s);
+      media.appendChild(v);
+      v.load();
+      var pr=v.play();
+      if(pr && pr.catch){ pr.catch(function(){}); }
+    } else {
+      var i=document.createElement("img");
+      i.src=full; i.alt=alt;
+      media.appendChild(i);
+    }
+    cap.textContent=alt+" \u00b7 "+file;
+    dl.href=full; dl.setAttribute("download", file);
+    g.href = kind==="videos" ? VID : IMG;
+    g.textContent = kind==="videos" ? "Open full Google Drive video collection \u2197" : "Open full Google Drive image collection \u2197";
+    lb.classList.add("open"); document.body.style.overflow="hidden";
   }
-  function close(){ lb.classList.remove('open'); media.innerHTML=''; document.body.style.overflow=''; }
-  document.querySelectorAll('.phbtn').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); open(b); }); });
-  document.getElementById('lbclose').addEventListener('click', close);
-  lb.addEventListener('click', function(e){ if(e.target===lb) close(); });
-  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+  function close(){
+    var v=media.querySelector("video");
+    if(v){ try{ v.pause(); v.removeAttribute("src"); v.load(); }catch(e){} }
+    lb.classList.remove("open"); media.innerHTML=""; document.body.style.overflow="";
+  }
+  document.querySelectorAll(".phbtn").forEach(function(b){ b.addEventListener("click", function(e){ e.preventDefault(); open(b); }); });
+  document.getElementById("lbclose").addEventListener("click", close);
+  lb.addEventListener("click", function(e){ if(e.target===lb) close(); });
+  document.addEventListener("keydown", function(e){ if(e.key==="Escape") close(); });
 })();
 </script>
 </body></html>
-<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="ab5998bb-af42-45b8-98ec-187c8f07c164" data-app-host="app.netlify.com" data-account-tier="free"></script>

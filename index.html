@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=ab5998bb-af42-45b8-98ec-187c8f07c164
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arron Whall — DJ Press Kit</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#080808;--card:#141416;--lime:#D7FF43;--muted:#9a9fa8;--line:rgba(255,255,255,.09)}
+html{scroll-behavior:smooth;background:#000}
+body{background:#000;font-family:Archivo,"Helvetica Neue",Arial,sans-serif;color:#f2f2f4;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:430px;margin:0 auto;background:var(--bg);position:relative;overflow:hidden}
+.cond{font-family:"Archivo Narrow",Archivo,sans-serif;font-weight:700;text-transform:uppercase}
+.mono{font-family:"JetBrains Mono",monospace}
+svg.ico{width:20px;height:20px;fill:currentColor;display:block}
+.sec-pad{padding:0 16px}
+section{padding:44px 16px 0;scroll-margin-top:8px}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--lime)}
+h2{font-family:"Archivo Narrow",sans-serif;font-weight:700;text-transform:uppercase;font-size:31px;line-height:.92;margin-top:8px;letter-spacing:-.005em}
+h2 .sl{color:var(--lime);padding:0 6px}
+.sub{font-size:14px;line-height:1.45;color:#c9cdd3;margin-top:10px}
+.card{background:var(--card);border-radius:20px;border:1px solid var(--line)}
+.sec{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
+.promo{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#a7adb6}
+.tri{display:inline-block;width:0;height:0;border-style:solid;border-width:5px 0 5px 8px;border-color:transparent transparent transparent #0b0b0c}
+
+/* hero */
+.hero{position:relative;padding:0}
+.hero-img{position:relative;width:100%;height:560px;overflow:hidden}
+.hero-img .phbtn{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.hero-img::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,8,8,.2) 0%,rgba(8,8,8,0) 32%,rgba(8,8,8,.55) 60%,#080808 94%)}
+.hero-top{position:absolute;top:20px;left:20px;display:flex;align-items:center;gap:9px;z-index:3;pointer-events:none}
+.hero-top img{width:34px}
+.hero-top span{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.22em;color:rgba(255,255,255,.88)}
+.hero .dl{top:18px;right:16px;bottom:auto}
+.hero-body{position:relative;margin-top:-190px;padding:0 20px 8px;z-index:3}
+.h-name{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:92px;line-height:.84;letter-spacing:-.01em;text-transform:uppercase;color:#fff}
+.tracked{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#a7adb6}
+.gpills{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.gp{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;border-radius:99px;padding:6px 12px;border:1px solid rgba(215,255,67,.65);color:var(--lime);background:rgba(215,255,67,.08)}
+.gp.solid{background:var(--lime);color:#0b0b0c;border-color:var(--lime);font-weight:700}
+.icons{display:flex;gap:18px;align-items:center;margin-top:16px;color:#e6e8eb;flex-wrap:wrap}
+.icons a{display:flex;padding:2px}
+.intro{font-size:16px;line-height:1.45;color:#e4e6ea;margin-top:14px}
+.btn{display:flex;align-items:center;justify-content:center;border-radius:99px;height:54px;font-weight:700;font-size:16px}
+.btn.acc{background:var(--lime);color:#0b0b0c}
+.btn.out{border:1px solid rgba(255,255,255,.24);color:#fff;height:48px;font-weight:600;font-size:15px}
+.btnrow{display:flex;gap:10px;margin-top:10px}
+.btnrow .btn{flex:1}
+
+/* download buttons */
+.dl{position:absolute;right:8px;bottom:8px;z-index:4;display:inline-flex;align-items:center;gap:4px;background:rgba(8,8,8,.78);color:var(--lime);border:1px solid rgba(215,255,67,.55);border-radius:99px;padding:5px 9px;font-family:"JetBrains Mono",monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(4px)}
+.ph{position:relative;border-radius:16px;overflow:hidden;background:#111}
+.phbtn{display:block;width:100%;height:100%;padding:0}
+.ph img{width:100%;height:100%;object-fit:cover}
+
+/* bio */
+.biogrid{margin-top:18px;display:grid;gap:14px}
+.biophoto{aspect-ratio:4/5}
+.bio{padding:20px 18px}
+.bio p{font-size:15.5px;line-height:1.5;color:#e2e4e8;margin-bottom:8px}
+.bio p:last-child{margin-bottom:0}
+.p2row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px;margin-top:14px}
+.p2row>*{min-width:0}
+.bkline a{overflow-wrap:anywhere}
+.stat{padding:18px 16px}
+.stat .lab{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.2em;color:var(--muted)}
+.stat .sub2{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.08em;color:#fff;margin-top:5px;line-height:1.4}
+.stat .big{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:64px;color:var(--lime);line-height:.9;margin-top:10px}
+.stat .bigl{font-size:12px;font-weight:700;letter-spacing:.06em;display:block;margin-top:3px}
+.stat .l2{font-size:12.5px;font-weight:700;margin-top:10px}
+.stat .l3{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.4}
+.bkline{margin-top:12px;font-size:12px;font-weight:700;letter-spacing:.04em}
+.bkline a{color:var(--lime);text-decoration:underline}
+.gcard{padding:18px 16px;display:flex;flex-direction:column;gap:10px}
+.gcard .gpills{margin-top:0;gap:6px}
+.gcard .gp{font-size:9.5px;padding:5px 9px}
+.gphoto{flex:1;min-height:150px;position:relative}
+.gphoto .phbtn,.gphoto img{position:absolute;inset:0;width:100%;height:100%}
+
+/* support */
+.p3sup{margin-top:18px;padding:20px 18px}
+.supnames{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:32px;line-height:1.02;text-transform:uppercase;color:#fff}
+.supnames i{color:var(--lime);font-style:normal;padding:0 2px}
+.p3sup p{font-size:13.5px;line-height:1.5;color:#cfd3d8;margin-top:12px}
+.p3reels{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.reel{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;display:block}
+.reel>a.rl{position:absolute;inset:0;display:block}
+.reel img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.reel .tag{position:absolute;left:10px;top:10px;font-family:"JetBrains Mono",monospace;font-size:9px;letter-spacing:.12em;background:rgba(8,8,8,.74);color:#fff;border-radius:99px;padding:5px 9px;z-index:2}
+.p3lab{margin-top:14px;padding:18px 16px 10px}
+.labrow{display:grid;grid-template-columns:118px 1fr 62px;gap:8px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.06);align-items:baseline}
+.labrow:last-child{border-bottom:0}
+.labrow .ln{font-size:12px;font-weight:700;color:#fff;letter-spacing:.02em}
+.labrow .lr{font-size:12.5px;color:#c9cdd3;line-height:1.35}
+.labrow .ly{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--lime);text-align:right}
+.labrow.hd span{font-family:"JetBrains Mono",monospace;font-size:9.5px;letter-spacing:.14em;color:var(--lime);font-weight:500}
+
+/* music */
+.feat{margin-top:18px;display:grid;gap:12px}
+.outnow{position:relative;display:block;border-radius:20px;overflow:hidden;height:170px}
+.outnow img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.outnow::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,8,.86),rgba(8,8,8,.15))}
+.outnow .ot{position:absolute;left:18px;top:16px;z-index:2;right:18px}
+.outnow .ot b{display:inline-block;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.18em;color:#0b0b0c;background:var(--lime);border-radius:99px;padding:4px 10px;font-weight:700}
+.outnow .ot span{display:block;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:34px;text-transform:uppercase;line-height:1;margin-top:8px}
+.outnow .ot em{display:block;font-style:normal;font-size:12.5px;color:#d5d8dc;margin-top:6px}
+.player{padding:14px 14px 12px}
+.player .ph-lbl{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:8px}
+.player .ph-lbl a{font-family:"JetBrains Mono",monospace;font-size:10.5px;color:var(--lime);text-decoration:underline;white-space:nowrap}
+.embed{border-radius:12px;overflow:hidden;background:#000}
+.embed iframe{display:block;border:0;width:100%}
+.dcard{margin-top:14px;padding:14px 14px 8px}
+.dsub{font-size:12.5px;color:var(--muted);line-height:1.4;margin:6px 0 8px}
+.tr{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)}
+.tn{width:36px;height:36px;border-radius:50%;background:var(--lime);color:#0b0b0c;display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:700}
+.tt{font-size:15px;font-weight:700;color:#fff;line-height:1.2}
+.ts{font-size:11.5px;color:#9a9fa8;line-height:1.35;margin-top:2px}
+.tp{display:inline-flex;align-items:center;white-space:nowrap;border:1px solid rgba(215,255,67,.55);color:var(--lime);border-radius:99px;padding:5px 10px;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.04em}
+.dfoot{font-size:12px;color:#aeb3bb;line-height:1.5;margin-top:12px;padding:0 4px}
+.dfoot a{color:var(--lime);text-decoration:underline}
+
+/* soundcloud rows */
+.scrow{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid rgba(255,255,255,.06)}
+.scrow .pi{width:32px;height:32px;border-radius:50%;background:var(--lime);display:flex;align-items:center;justify-content:center}
+.scrow .nm{display:block;font-size:14px;font-weight:700;color:#fff;line-height:1.25}
+.scrow .ur{display:block;font-size:11px;color:#9a9fa8;margin-top:2px;word-break:break-all}
+
+/* video cards */
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:var(--lime);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(215,255,67,.2),0 6px 18px rgba(0,0,0,.5);pointer-events:none;z-index:3}
+.play::after{content:"";margin-left:4px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent #0b0b0c}
+.play.sm{width:44px;height:44px;box-shadow:0 0 0 6px rgba(215,255,67,.2),0 4px 12px rgba(0,0,0,.5)}
+.play.sm::after{border-width:9px 0 9px 14px;margin-left:3px}
+.yt{position:relative;display:block;border-radius:20px;overflow:hidden;margin-top:18px;aspect-ratio:16/9}
+.yt img{width:100%;height:100%;object-fit:cover}
+.yt .cap{position:absolute;left:16px;bottom:14px;z-index:3}
+.yt .cap b{display:block;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.18em;color:var(--lime);font-weight:500}
+.yt .cap span{display:block;font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:26px;text-transform:uppercase;margin-top:3px}
+.yt::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,8,0) 45%,rgba(8,8,8,.85))}
+.ytinfo{font-size:12.5px;color:#b9bec6;line-height:1.55;margin-top:10px}
+.ytinfo a{color:var(--lime);text-decoration:underline}
+.sccard{margin-top:16px;padding:18px 16px 8px}
+
+/* solomon */
+.sol{margin-top:28px;padding:20px 16px;border:1px solid rgba(215,255,67,.35)}
+.sol h3{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:30px;text-transform:uppercase;line-height:1;margin-top:6px}
+.sol .vsub{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.1em;color:#aeb3bb;margin-top:8px}
+.solgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.solcard .reel{aspect-ratio:9/14}
+.solcard .dt{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.08em;color:var(--lime);margin-top:9px}
+.solcard .tk{font-size:13px;font-weight:700;margin-top:3px}
+.solcard .q{font-size:12px;color:#c9cdd3;line-height:1.4;margin-top:4px}
+.solcard .wl{display:inline-block;margin-top:7px;font-size:12px;color:var(--lime);text-decoration:underline}
+.solcard .sdl{display:inline-block;margin:7px 0 0 8px;font-family:"JetBrains Mono",monospace;font-size:10px;color:#aeb3bb;text-decoration:underline}
+.ctx{font-size:12.5px;color:#b9bec6;line-height:1.5;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.07)}
+
+/* photos */
+.galbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;flex-wrap:wrap}
+.galbar a{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--lime);text-decoration:underline}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.grid2 .ph{aspect-ratio:1/1}
+.ph.logo{display:flex;align-items:center;justify-content:center;background:#101012}
+.ph.logo .phbtn{display:flex;align-items:center;justify-content:center}
+.ph.logo img{width:46%;height:auto;object-fit:contain}
+.tapnote{font-size:12.5px;color:#aeb3bb;margin-top:10px;line-height:1.45}
+.tapnote a{color:var(--lime);text-decoration:underline}
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.vcard .ph{aspect-ratio:4/5}
+.vcard .vcap{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.1em;color:#c9cdd3;margin-top:7px}
+.vcard:first-child{grid-column:1 / -1}
+.vcard:first-child .ph{aspect-ratio:16/10}
+.mdesc p{font-size:13px;color:#c9cdd3;line-height:1.5;margin-top:10px}
+.mdesc a{color:var(--lime);text-decoration:underline;font-weight:700}
+
+/* gigs / socials */
+.gigs{margin-top:18px;padding:18px 16px 10px}
+.gig{display:grid;grid-template-columns:100px 1fr 100px;gap:8px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.06);align-items:baseline}
+.gig:last-child{border-bottom:0}
+.gig .gd{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--lime)}
+.gig .ge{font-size:15px;font-weight:700}
+.gig .gl{font-size:13px;color:#c9cdd3;text-align:right}
+.gig.hd span{font-family:"JetBrains Mono",monospace;font-size:9.5px;letter-spacing:.14em;color:var(--muted);font-weight:500}
+.chips3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}
+.chips3 a{display:block;background:#1b1b1e;border-radius:12px;padding:10px}
+.chips3 b{display:block;font-size:11px;letter-spacing:.04em}
+.chips3 span{display:block;font-size:10.5px;color:#aeb3bb;margin-top:3px;word-break:break-all}
+.soc{margin-top:12px;padding:18px 16px}
+.soc3{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.sc3{display:block;background:#1b1b1e;border-radius:12px;padding:11px 12px;min-width:0}
+.sc3 b{display:block;font-size:13.5px;color:#fff;line-height:1.2}
+.sc3 span{display:block;font-size:12px;color:#c9cdd3;margin-top:2px}
+.sc3 em{display:block;font-style:normal;font-family:"JetBrains Mono",monospace;font-size:10px;color:var(--lime);text-decoration:underline;margin-top:4px;word-break:break-all;line-height:1.3}
+.rider{margin-top:12px;padding:18px 16px}
+.rider h3{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:30px;text-transform:uppercase;margin:4px 0 4px}
+.rider .rnote{font-size:12.5px;color:#aeb3bb;line-height:1.4}
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.rc{background:#1b1b1e;border-radius:12px;padding:12px}
+.rc b{display:block;font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.12em;color:var(--lime);margin-bottom:6px}
+.rc div{font-size:12.5px;line-height:1.5;color:#dfe1e5}
+.rcon{font-size:12px;font-weight:700;margin-top:12px;letter-spacing:.03em}
+.rcon a{color:var(--lime);text-decoration:underline}
+
+/* booking */
+.book{margin:44px 16px 0;background:var(--lime);color:#0b0b0c;border-radius:22px;padding:26px 22px}
+.book h3{font-family:"Archivo Narrow",sans-serif;font-weight:700;font-size:56px;text-transform:uppercase;line-height:.9}
+.book .bl{display:block;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.18em;margin-top:14px}
+.book a.em{display:inline-block;font-size:17px;font-weight:700;text-decoration:underline;margin-top:6px;word-break:break-all}
+.book .tel{display:inline-block;font-size:17px;font-weight:700;margin-top:6px}
+.book .bbtn{display:flex;align-items:center;justify-content:center;margin-top:18px;height:50px;border-radius:99px;background:#0b0b0c;color:var(--lime);font-weight:700;font-size:15px}
+footer{padding:30px 16px 34px;display:flex;justify-content:space-between;font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.18em;color:#5f646c}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}
+.lb.open{display:flex}
+.lbbox{width:100%;max-width:760px;display:flex;flex-direction:column;gap:12px;align-items:center}
+.lbmedia{max-height:68vh;max-width:100%;display:flex;justify-content:center}
+.lbmedia img,.lbmedia video{max-height:68vh;max-width:100%;border-radius:12px;object-fit:contain}
+.lbcap{font-size:13px;color:#dfe1e5;text-align:center}
+.lbpromo{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime)}
+.lbacts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.lbacts a{display:inline-flex;align-items:center;border-radius:99px;padding:11px 18px;font-weight:700;font-size:14px}
+.lbacts .d{background:var(--lime);color:#0b0b0c}
+.lbacts .g{border:1px solid rgba(255,255,255,.3);color:#fff}
+.lbclose{position:absolute;top:14px;right:16px;width:42px;height:42px;border-radius:50%;background:#1b1b1e;color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center}
+
+/* desktop A4 */
+@media (min-width:768px){
+  .wrap{max-width:794px}
+  section{padding:64px 40px 0}
+  .hero-img{height:900px}
+  .hero-body{margin-top:-330px;padding:0 40px 10px}
+  .h-name{font-size:170px}
+  .hero-top{left:40px;top:28px}
+  .hero .dl{right:36px;top:26px}
+  h2{font-size:64px}
+  .biogrid{grid-template-columns:300px 1fr;gap:20px;align-items:stretch}
+  .biophoto{aspect-ratio:auto;min-height:100%}
+  .bio p{font-size:17px}
+  .p2row{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+  .supnames{font-size:46px}
+  .labrow{grid-template-columns:200px 1fr 90px}
+  .feat{grid-template-columns:1fr 1fr;align-items:stretch}
+  .outnow{height:auto;min-height:190px}
+  .players2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  .players2 .player{margin-top:0!important}
+  .dcard{padding:18px 20px 10px}
+  .tr{grid-template-columns:40px minmax(0,1fr) auto;padding:11px 0}
+  .tn{width:40px;height:40px}
+  .tt{font-size:16.5px}
+  .ts{font-size:12.5px}
+  .grid2{grid-template-columns:repeat(3,1fr);gap:10px}
+  .vgrid{grid-template-columns:1fr 1fr}
+  .vcard:first-child{grid-column:1 / -1}
+  .soc3{grid-template-columns:repeat(3,1fr)}
+  .rgrid{grid-template-columns:repeat(4,1fr)}
+  .gig{grid-template-columns:140px 1fr 140px}
+  .book{margin:64px 40px 0;padding:36px 34px}
+  .book h3{font-size:80px}
+  footer{padding:36px 40px 40px}
+  .solgrid{gap:18px}
+  .p3reels{gap:18px}
+}
+
+/* compact Solomun & support thumbnail cards */
+#solomon .solcard .ph.vid { aspect-ratio: 16/10; height: 175px; max-height: 185px; width: 100%; overflow: hidden; border-radius: 10px; position: relative; }
+#solomon .solcard .ph.vid .phbtn { width: 100%; height: 100%; display: block; }
+#solomon .solcard .ph.vid img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
+#solomon .solcard .reel { aspect-ratio: auto !important; height: 320px; max-height: 320px; overflow: hidden; border-radius: 10px; }
+#solomon .solcard .reel iframe { height: 320px !important; }
+@media (max-width: 520px) {
+  #solomon .solgrid { grid-template-columns: 1fr 1fr; gap: 10px; }
+  #solomon .solcard .ph.vid { height: 135px; max-height: 145px; }
+  #solomon .solcard .reel { height: 260px; max-height: 260px; }
+  #solomon .solcard .reel iframe { height: 260px !important; }
+}
+
+
+/* Compact Live DJ Video thumbnail cards (full-width featured Clip 01 + balanced 2x2 grid for Clips 02-05) */
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+.vgrid .vcard{width:100%;min-width:0}
+.vgrid .vcard:first-child{grid-column:auto}
+.ph.vid.djclip{width:100%;height:185px;max-height:none;aspect-ratio:auto;overflow:hidden;border-radius:10px;position:relative;border:1px solid #262626;background:#0e0e0e}
+.vgrid .vcard:first-child .ph.vid.djclip{height:185px}
+.ph.vid.djclip .phbtn{width:100%;height:100%;display:block;padding:0;border:0;background:transparent}
+.ph.vid.djclip img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+@media (max-width:640px){
+  .ph.vid.djclip{height:135px}
+  .vgrid .vcard:first-child .ph.vid.djclip{height:135px}
+}
+/* Guarantee zero horizontal overflow on mobile and consistent centered width */
+html,body{overflow-x:hidden;max-width:100%}
+.wrap{overflow-x:hidden}
+
+.solgrid.sol3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:640px){.solgrid.sol3{grid-template-columns:1fr}}
+
+</style>  <meta name="description" content="Official DJ Press Kit for Arron Whall — UK-based Indie Dance, Tech House & Hypnotic Melodic Techno artist." />
+  <meta property="og:title" content="Arron Whall — Official DJ Press Kit" />
+  <meta property="og:description" content="Official DJ Press Kit for Arron Whall — Bio, Discography, Live Sets, Press Photos, Videos & Bookings." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/studio_01.jpg" />
+</head>
+<body>
+
+<div class="wrap">
+
+<!-- 1 HERO -->
+<header class="hero" id="top">
+  <div class="hero-img"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_01.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_01.jpg" data-kind="images" data-alt="Arron Whall studio portrait" aria-label="Open hero portrait"><img src="assets/studio_01.jpg" alt="Arron Whall"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_01.jpg" download="PROMO_ONLY_Arron_Whall_Studio_01.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_01.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+  <div class="hero-top"><img src="assets/logo_white.png" alt="Arron Whall logo"><span>ELECTRONIC MUSIC ARTIST</span></div>
+  <div class="hero-body">
+    <div class="h-name">Arron<br>Whall</div>
+    <div class="tracked" style="margin-top:14px">UK-Based Artist &bull; Cleethorpes</div>
+    <div class="gpills"><span class="gp solid">Indie Dance</span><span class="gp">Tech House</span><span class="gp">Hypnotic Melodic Techno</span></div>
+    <div class="icons">
+<a target="_blank" rel="noopener" aria-label="Instagram" href="https://www.instagram.com/arronwhalll/"><svg class="ico" viewbox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.8 6.2a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"></path></svg></a>
+<a target="_blank" rel="noopener" aria-label="Spotify" href="https://open.spotify.com/artist/1MrkWEp9PItkoOgcUWonC3"><svg class="ico" viewbox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm4.6 14.4a.62.62 0 0 1-.86.21c-2.35-1.44-5.3-1.76-8.79-.96a.62.62 0 1 1-.28-1.21c3.81-.87 7.08-.5 9.72 1.11a.62.62 0 0 1 .21.85zm1.23-2.74a.78.78 0 0 1-1.07.26c-2.69-1.65-6.79-2.13-9.97-1.17a.78.78 0 1 1-.45-1.49c3.63-1.1 8.15-.56 11.24 1.33a.78.78 0 0 1 .25 1.07zm.1-2.85C14.8 8.9 9.4 8.72 6.3 9.66a.93.93 0 1 1-.54-1.79c3.56-1.08 9.52-.87 13.27 1.36a.93.93 0 0 1-.95 1.6z"></path></svg></a>
+<a target="_blank" rel="noopener" aria-label="SoundCloud" href="https://soundcloud.com/arron-whall"><svg class="ico" viewbox="0 0 24 24"><path d="M1.5 13.5a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2a.5.5 0 0 1 .5-.5zm2-2a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0v-4a.5.5 0 0 1 .5-.5zm2-1.5a.5.5 0 0 1 .5.5v5.5a.5.5 0 0 1-1 0V10.5a.5.5 0 0 1 .5-.5zm2-1.5A.5.5 0 0 1 8 9v7a.5.5 0 0 1-1 0V9a.5.5 0 0 1 .5-.5zm2-1.5a.5.5 0 0 1 .5.5V16a.5.5 0 0 1-1 0V7.5a.5.5 0 0 1 .5-.5zm6.2 1.1A4.3 4.3 0 0 0 11.5 11v5a1 1 0 0 0 1 1H19a3 3 0 0 0 .4-5.97 4.3 4.3 0 0 0-3.7-2.93z"></path></svg></a>
+<a target="_blank" rel="noopener" aria-label="Beatport" href="https://www.beatport.com/artist/arron-whall/354358"><svg class="ico" viewbox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.6 5h2.2a3.1 3.1 0 0 1 1.2 5.95A3.4 3.4 0 0 1 12.4 19h-3.5V9.4l1.5-2.4zm.1 2.2-0.1.2v2.2h2a1.2 1.2 0 0 0 0-2.4zm-.1 4.1v3.9h1.9a1.95 1.95 0 0 0 0-3.9z"></path></svg></a>
+<a target="_blank" rel="noopener" aria-label="Apple Music" href="https://music.apple.com/gb/artist/arron-whall/697890178"><svg class="ico" viewbox="0 0 24 24"><path d="M20 3.2 9.2 5.4a1 1 0 0 0-.8 1v9.3a3.3 3.3 0 0 0-1.6-.4c-1.7 0-3 1-3 2.3s1.3 2.3 3 2.3 3-1 3-2.3V9.1l9.2-1.8v6.6a3.3 3.3 0 0 0-1.6-.4c-1.7 0-3 1-3 2.3s1.3 2.3 3 2.3 3-1 3-2.3V4.2a1 1 0 0 0-1.2-1z"></path></svg></a>
+<a target="_blank" rel="noopener" aria-label="YouTube" href="https://www.youtube.com/@ArronWhall"><svg class="ico" viewbox="0 0 24 24"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.7 12 4.7 12 4.7s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 4.8 2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-4.8zM9.8 15.1V8.9l5.7 3.1z"></path></svg></a>
+<a target="_blank" rel="noopener" aria-label="TikTok" href="https://www.tiktok.com/@arronwhall"><svg class="ico" viewbox="0 0 24 24"><path d="M16.5 2h-3.1v13.2a2.6 2.6 0 1 1-2.6-2.6c.27 0 .53.04.78.12V9.5a5.8 5.8 0 0 0-.78-.05 5.75 5.75 0 1 0 5.75 5.75V8.6a6.9 6.9 0 0 0 4 1.28V6.75A3.9 3.9 0 0 1 16.5 2z"></path></svg></a>
+<a target="_blank" rel="noopener" aria-label="Facebook" href="https://www.facebook.com/arron.whall"><svg class="ico" viewbox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.7c0-.9.3-1.6 1.6-1.6h1.7V4.2A22 22 0 0 0 14.3 4c-2.4 0-4 1.5-4 4.2v2.6H7.6V14h2.7v8z"></path></svg></a>
+</div>
+    <p class="intro">UK-based DJ &amp; producer with nearly 30 years in underground music &mdash; Indie Dance, Tech House &amp; Hypnotic Melodic Techno.</p>
+    <a class="btn acc" style="margin-top:16px" href="mailto:arronwhallmusic@gmail.com?subject=Booking%20Enquiry%20%E2%80%94%20Arron%20Whall">Book Arron Whall</a>
+    <div class="btnrow">
+      <a class="btn out" href="#music">Listen</a>
+      <a class="btn out" href="https://www.instagram.com/arronwhalll/" target="_blank" rel="noopener noreferrer">Follow</a>
+    </div>
+  </div>
+</header>
+
+<!-- 2 BIO -->
+<section id="bio">
+  <div class="eyebrow">Electronic Music Artist</div>
+  <h2>Artist<span class="sl">/</span>Biography</h2>
+  <div class="biogrid">
+    <div class="ph biophoto"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_02.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_02.jpg" data-kind="images" data-alt="Arron Whall studio portrait" aria-label="Open Arron Whall studio portrait"><img src="assets/studio_02.jpg" alt="Arron Whall studio portrait" style="object-position:50% 25%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_02.jpg" download="PROMO_ONLY_Arron_Whall_Studio_02.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_02.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+    <div class="card bio">
+      <div class="sec" style="margin-bottom:10px">Artist Biography</div>
+      <p>Arron Whall's story in electronic music began at 14, when an obsession with records and the energy of the dancefloor first pulled him behind the decks.</p>
+      <p>Now 43, he brings nearly three decades of instinct, experience and restless curiosity to every set and production. From standout UK parties to clubs across Europe, Arron has built a reputation for reading a room, building tension and creating moments people remember.</p>
+      <p>He has shared line-ups with some of the scene's biggest names - from established icons to today's leading artists. Away from the booth, Arron has spent more than 20 years as a promoter and the driving force behind Glitch, the long-running party that is still going strong today.</p>
+      <p>That rare perspective - shaping line-ups, crowds and club culture from the ground up - runs through his music. His productions combine hypnotic grooves, cinematic atmosphere and emotional weight, created by someone who understands not only how a track sounds, but exactly how it should feel on a dancefloor.</p>
+    </div>
+  </div>
+  <div class="p2row">
+    <div class="card stat">
+      <div class="lab">PROFILE</div>
+      <div class="sub2">UK-BASED ARTIST &bull; CLEETHORPES</div>
+      <div class="big">38</div>
+      <span class="bigl">UNIQUE RELEASED TRACKS</span>
+      <div class="l2">17 RELEASES &bull; 11 RECORD LABELS</div>
+      <div class="l3">39 Beatport listings incl. 1 remix &bull; Nearly 30 years in underground music</div>
+      <div class="bkline">BOOKINGS: <a href="mailto:arronwhallmusic@gmail.com">ARRONWHALLMUSIC@GMAIL.COM</a></div>
+    </div>
+    <div class="card gcard">
+      <div class="sec">Genres</div>
+      <div class="gpills"><span class="gp">Indie Dance</span><span class="gp">Tech House</span><span class="gp">Hypnotic Melodic Techno</span></div>
+      <div class="ph gphoto"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Live_ELH18268.jpg" data-file="PROMO_ONLY_Arron_Whall_Live_ELH18268.jpg" data-kind="images" data-alt="Arron Whall live" aria-label="Open Arron Whall live"><img src="assets/ELH18268.jpg" alt="Arron Whall live"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Live_ELH18268.jpg" download="PROMO_ONLY_Arron_Whall_Live_ELH18268.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Live_ELH18268.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px;border-left:3px solid #d7ff43;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+    <div>
+      <div class="sec" style="color:#d7ff43;margin-bottom:4px">Chart Achievement</div>
+      <div style="font-family:'Archivo Narrow',sans-serif;font-weight:700;font-size:26px;line-height:1.08;text-transform:uppercase;color:#fff">5 Tracks in the Beatport Top 100</div>
+    </div>
+    <p style="margin:0;color:#b8b8b8;font-size:13.5px;max-width:440px">Arron Whall has achieved five tracks in the Beatport Top 100 charts, cementing his momentum across Indie Dance, Tech House and Hypnotic Melodic Techno.</p>
+  </div>
+</section>
+
+<!-- 3 SUPPORT + LABELS -->
+<section id="support">
+  <div class="eyebrow">Selected Support &amp; Highlights</div>
+  <h2>Selected Support<span class="sl">/</span>Highlights</h2>
+  <div class="card p3sup">
+    <div class="supnames">Solomun <i>/</i> Magdalena <i>/</i> Peredel <i>/</i> and many more</div>
+    <p>Verified: DJ Solomun reels in Egypt &amp; Pacha (Aug 2026); Magdalena Solomun email confirming support for "Put the Drop" (Jun 2026). Self-reported press-sheet / Presk.it claims (not independently verified): 5 tracks in Beatport Indie Dance Top 50; North East EP Beatport Hype Top 100 ("Put The Drop" #10, "Tell Me" #12).</p>
+  </div>
+  <div class="card p3lab">
+    <div class="sec" style="margin-bottom:6px">Record Labels (11 verified &mdash; editable table)</div>
+    <div class="labrow hd"><span>RECORD LABEL</span><span>VERIFIED RELEASES</span><span style="text-align:right">YEARS</span></div>
+    <div class="labrow"><span class="ln">NOCTURNA LABEL</span><span class="lr">Don't Know (Single); Road to Clee (EP)</span><span class="ly">2026</span></div>
+<div class="labrow"><span class="ln">EGO MUSIC LABEL</span><span class="lr">Out Out (EP); You Make Waves (Single); North East (EP)</span><span class="ly">2026</span></div>
+<div class="labrow"><span class="ln">INHOME MUSIC</span><span class="lr">BACK TO NIKEY (EP)</span><span class="ly">2026</span></div>
+<div class="labrow"><span class="ln">PHOTONIC MUSIC</span><span class="lr">Space to Feel (EP); Keep Pushing (EP)</span><span class="ly">2025&ndash;2026</span></div>
+<div class="labrow"><span class="ln">SLOW CYCLE RECORDS</span><span class="lr">99 (EP, with Kinree)</span><span class="ly">2026</span></div>
+<div class="labrow"><span class="ln">UFO SOUND</span><span class="lr">Wake Up (Single; also on UFO SOUND: ABDUCTIVE COMPILATION #4)</span><span class="ly">2025</span></div>
+<div class="labrow"><span class="ln">DEAR DEER MAFIA</span><span class="lr">My New Body (EP) &mdash; press sheet listed Dear Deer Productions</span><span class="ly">2025</span></div>
+<div class="labrow"><span class="ln">DEAR DEER PRODUCTIONS</span><span class="lr">Mind Extract (EP); My Mind Is Going (EP); Move Your Body (EP)</span><span class="ly">2025</span></div>
+<div class="labrow"><span class="ln">PENDA RECORDS</span><span class="lr">Penda Various 001 (Compilation &mdash; &quot;Don't Press&quot;)</span><span class="ly">2025</span></div>
+<div class="labrow"><span class="ln">PURPLE PROJEXTS RECORDS</span><span class="lr">Tell Me (Single &mdash; Martyn Long, Pete Caldera &amp; Arron Whall)</span><span class="ly">2023&ndash;2024</span></div>
+<div class="labrow"><span class="ln">MIGHTY MOOG RECORDS</span><span class="lr">Darkness EP (EP)</span><span class="ly">2013</span></div>
+  </div>
+</section>
+
+<!-- 4 TRACKS + PLAYERS -->
+<section id="music">
+  <div class="eyebrow">Discography</div>
+  <h2>Discography<span class="sl">/</span>Released Tracks</h2>
+  <div class="card dcard">
+    <div class="sec">My Tracks</div>
+    <div class="dsub">38 unique released tracks across 17 releases on 11 labels (39 Beatport listings incl. 1 remix). Primary dates: Beatport/Deezer.</div>
+    <div class="tr"><a class="tn" href="https://music.apple.com/gb/album/road-to-clee-single/6819380876" target="_blank" rel="noopener" aria-label="Play All I Wanna Do">01</a><div class="tm"><div class="tt">All I Wanna Do</div><div class="ts">Original Mix · Road to Clee (EP) · Nocturna Label &middot; 6 Nov 2026 (Apple/TS: 20 Nov)</div></div><a class="tp" href="https://music.apple.com/gb/album/road-to-clee-single/6819380876" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/road-to-clee-single/6819380876" target="_blank" rel="noopener" aria-label="Play Don&#x27;t Let">02</a><div class="tm"><div class="tt">Don&#x27;t Let</div><div class="ts">Original Mix · Road to Clee (EP) · Nocturna Label · SC: &quot;Dont Let&quot; &middot; 6 Nov 2026 (Apple/TS: 20 Nov)</div></div><a class="tp" href="https://music.apple.com/gb/album/road-to-clee-single/6819380876" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/road-to-clee-single/6819380876" target="_blank" rel="noopener" aria-label="Play Fire Soul">03</a><div class="tm"><div class="tt">Fire Soul</div><div class="ts">Original Mix · Road to Clee (EP) · Nocturna Label &middot; 6 Nov 2026 (Apple/TS: 20 Nov)</div></div><a class="tp" href="https://music.apple.com/gb/album/road-to-clee-single/6819380876" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/north-east-single/6815684380" target="_blank" rel="noopener" aria-label="Play Put the Drop">04</a><div class="tm"><div class="tt">Put the Drop</div><div class="ts">Extended / 3:31 edit · North East (EP) · Ego Music Label · Magdalena Solomun email support; Presk.it claim: BP Hype #10 &middot; 9 Oct 2026 (Apple/TS: 23 Oct)</div></div><a class="tp" href="https://music.apple.com/gb/album/north-east-single/6815684380" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/north-east-single/6815684380" target="_blank" rel="noopener" aria-label="Play Tell Me">05</a><div class="tm"><div class="tt">Tell Me</div><div class="ts">Extended / 2:48 edit · North East (EP) · Ego Music Label · Presk.it claim (unverified): BP Hype #12 &middot; 9 Oct 2026 (Apple/TS: 23 Oct)</div></div><a class="tp" href="https://music.apple.com/gb/album/north-east-single/6815684380" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/you-make-waves-single/1872626850" target="_blank" rel="noopener" aria-label="Play You Make Waves">06</a><div class="tm"><div class="tt">You Make Waves</div><div class="ts">Original Mix · You Make Waves (Single) · Ego Music Label &middot; 27 Mar 2026 (Apple: 10 Apr)</div></div><a class="tp" href="https://music.apple.com/gb/album/you-make-waves-single/1872626850" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/back-to-nikey-single/1874694316" target="_blank" rel="noopener" aria-label="Play Back To Nikey">07</a><div class="tm"><div class="tt">Back To Nikey</div><div class="ts">Original Mix · BACK TO NIKEY (EP) · Inhome Music &middot; 27 Feb 2026</div></div><a class="tp" href="https://music.apple.com/gb/album/back-to-nikey-single/1874694316" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/back-to-nikey-single/1874694316" target="_blank" rel="noopener" aria-label="Play Feel my Bass">08</a><div class="tm"><div class="tt">Feel my Bass</div><div class="ts">Original Mix · BACK TO NIKEY (EP) · Inhome Music &middot; 27 Feb 2026</div></div><a class="tp" href="https://music.apple.com/gb/album/back-to-nikey-single/1874694316" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://soundcloud.com/arron-whall/sets/back-to-nikey" target="_blank" rel="noopener" aria-label="Play Let Go">09</a><div class="tm"><div class="tt">Let Go</div><div class="ts">Original Mix · BACK TO NIKEY (EP) · Inhome Music · SC: &quot;Lets Go&quot; &middot; 27 Feb 2026</div></div><a class="tp" href="https://soundcloud.com/arron-whall/sets/back-to-nikey" target="_blank" rel="noopener">SC ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/keep-pushing-ep/1868034412" target="_blank" rel="noopener" aria-label="Play The Future">10</a><div class="tm"><div class="tt">The Future</div><div class="ts">Original · Keep Pushing (EP) · Photonic Music &middot; 6 Feb 2026</div></div><a class="tp" href="https://music.apple.com/gb/album/keep-pushing-ep/1868034412" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/keep-pushing-ep/1868034412" target="_blank" rel="noopener" aria-label="Play Party People">11</a><div class="tm"><div class="tt">Party People</div><div class="ts">Original · Keep Pushing (EP) · Photonic Music &middot; 6 Feb 2026</div></div><a class="tp" href="https://music.apple.com/gb/album/keep-pushing-ep/1868034412" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/keep-pushing-ep/1868034412" target="_blank" rel="noopener" aria-label="Play Sandstorm">12</a><div class="tm"><div class="tt">Sandstorm</div><div class="ts">Original · Keep Pushing (EP) · Photonic Music &middot; 6 Feb 2026</div></div><a class="tp" href="https://music.apple.com/gb/album/keep-pushing-ep/1868034412" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/keep-pushing-ep/1868034412" target="_blank" rel="noopener" aria-label="Play The Rhythm">13</a><div class="tm"><div class="tt">The Rhythm</div><div class="ts">Original · Keep Pushing (EP) · Photonic Music &middot; 6 Feb 2026</div></div><a class="tp" href="https://music.apple.com/gb/album/keep-pushing-ep/1868034412" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/99-single/1852349266" target="_blank" rel="noopener" aria-label="Play 99">14</a><div class="tm"><div class="tt">99</div><div class="ts">Extended (w/ Kinree) · 99 (EP) · Slow Cycle Records · Kinree &amp; Arron Whall &middot; 30 Jan 2026 (Apple/TS: 13 Feb)</div></div><a class="tp" href="https://music.apple.com/gb/album/99-single/1852349266" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/99-single/1852349266" target="_blank" rel="noopener" aria-label="Play Let&#x27;s Dance">15</a><div class="tm"><div class="tt">Let&#x27;s Dance</div><div class="ts">Extended (w/ Kinree) · 99 (EP) · Slow Cycle Records · Kinree &amp; Arron Whall &middot; 30 Jan 2026 (Apple/TS: 13 Feb)</div></div><a class="tp" href="https://music.apple.com/gb/album/99-single/1852349266" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/out-out-single/1851225250" target="_blank" rel="noopener" aria-label="Play Out Out">16</a><div class="tm"><div class="tt">Out Out</div><div class="ts">Original Mix · Out Out (EP) · Ego Music Label &middot; 9 Jan 2026 (Apple: 23 Jan)</div></div><a class="tp" href="https://music.apple.com/gb/album/out-out-single/1851225250" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/out-out-single/1851225250" target="_blank" rel="noopener" aria-label="Play Work Hard">17</a><div class="tm"><div class="tt">Work Hard</div><div class="ts">Original Mix · Out Out (EP) · Ego Music Label &middot; 9 Jan 2026 (Apple: 23 Jan)</div></div><a class="tp" href="https://music.apple.com/gb/album/out-out-single/1851225250" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/dont-know-single/1861934500" target="_blank" rel="noopener" aria-label="Play Don&#x27;t Know">18</a><div class="tm"><div class="tt">Don&#x27;t Know</div><div class="ts">Original Mix · Don&#x27;t Know (Single) · Nocturna Label &middot; 2 Jan 2026 (Apple: 16 Jan)</div></div><a class="tp" href="https://music.apple.com/gb/album/dont-know-single/1861934500" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/wake-up-single/1856655674" target="_blank" rel="noopener" aria-label="Play Wake Up">19</a><div class="tm"><div class="tt">Wake Up</div><div class="ts">Original Mix · Wake up (Single + Comp.) · UFO Sound · Also on UFO ABDUCTIVE COMP #4 &middot; 19 Dec 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/wake-up-single/1856655674" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/space-to-feel-ep/1838017204" target="_blank" rel="noopener" aria-label="Play Drill">20</a><div class="tm"><div class="tt">Drill</div><div class="ts">Original Mix · Space to Feel (EP) · Photonic Music &middot; 3 Oct 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/space-to-feel-ep/1838017204" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/space-to-feel-ep/1838017204" target="_blank" rel="noopener" aria-label="Play Drill (Larsun Hesh Remix)"><span class="tri"></span></a><div class="tm"><div class="tt">Drill (Larsun Hesh Remix)</div><div class="ts">Larsun Hesh Remix · Space to Feel (EP) · Photonic Music · Remix of #20 (39th Beatport entry) &middot; 3 Oct 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/space-to-feel-ep/1838017204" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/space-to-feel-ep/1838017204" target="_blank" rel="noopener" aria-label="Play Lack Speed">21</a><div class="tm"><div class="tt">Lack Speed</div><div class="ts">Original Mix · Space to Feel (EP) · Photonic Music &middot; 3 Oct 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/space-to-feel-ep/1838017204" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/space-to-feel-ep/1838017204" target="_blank" rel="noopener" aria-label="Play Fiver">22</a><div class="tm"><div class="tt">Fiver</div><div class="ts">Original Mix · Space to Feel (EP) · Photonic Music &middot; 3 Oct 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/space-to-feel-ep/1838017204" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/my-new-body-single/1813937688" target="_blank" rel="noopener" aria-label="Play Come On">23</a><div class="tm"><div class="tt">Come On</div><div class="ts">Original · My New Body (EP) · Dear Deer Mafia &middot; 6 Jun 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/my-new-body-single/1813937688" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/my-new-body-single/1813937688" target="_blank" rel="noopener" aria-label="Play My Body">24</a><div class="tm"><div class="tt">My Body</div><div class="ts">Original · My New Body (EP) · Dear Deer Mafia &middot; 6 Jun 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/my-new-body-single/1813937688" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/my-new-body-single/1813937688" target="_blank" rel="noopener" aria-label="Play ReaL ReaL">25</a><div class="tm"><div class="tt">ReaL ReaL</div><div class="ts">Original · My New Body (EP) · Dear Deer Mafia &middot; 6 Jun 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/my-new-body-single/1813937688" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/move-your-body-single/1810211139" target="_blank" rel="noopener" aria-label="Play DSL">26</a><div class="tm"><div class="tt">DSL</div><div class="ts">Original · Move Your Body (EP) · Dear Deer Productions &middot; 30 May 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/move-your-body-single/1810211139" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/move-your-body-single/1810211139" target="_blank" rel="noopener" aria-label="Play Kaleidoscope">27</a><div class="tm"><div class="tt">Kaleidoscope</div><div class="ts">Original · Move Your Body (EP) · Dear Deer Productions &middot; 30 May 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/move-your-body-single/1810211139" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/move-your-body-single/1810211139" target="_blank" rel="noopener" aria-label="Play Twisted Groove">28</a><div class="tm"><div class="tt">Twisted Groove</div><div class="ts">Original · Move Your Body (EP) · Dear Deer Productions &middot; 30 May 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/move-your-body-single/1810211139" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/my-mind-is-going-single/1810767026" target="_blank" rel="noopener" aria-label="Play Don&#x27;t Stop">29</a><div class="tm"><div class="tt">Don&#x27;t Stop</div><div class="ts">Original · My Mind Is Going (EP) · Dear Deer Productions &middot; 16 May 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/my-mind-is-going-single/1810767026" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/my-mind-is-going-single/1810767026" target="_blank" rel="noopener" aria-label="Play Da Door">30</a><div class="tm"><div class="tt">Da Door</div><div class="ts">Original · My Mind Is Going (EP) · Dear Deer Productions &middot; 16 May 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/my-mind-is-going-single/1810767026" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/my-mind-is-going-single/1810767026" target="_blank" rel="noopener" aria-label="Play Drive Way">31</a><div class="tm"><div class="tt">Drive Way</div><div class="ts">Original · My Mind Is Going (EP) · Dear Deer Productions &middot; 16 May 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/my-mind-is-going-single/1810767026" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/mind-extract-single/1800232118" target="_blank" rel="noopener" aria-label="Play Stop My G">32</a><div class="tm"><div class="tt">Stop My G</div><div class="ts">Original · Mind Extract (EP) · Dear Deer Productions · Beatport debut on Dear Deer &middot; 11 Apr 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/mind-extract-single/1800232118" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/mind-extract-single/1800232118" target="_blank" rel="noopener" aria-label="Play Predict">33</a><div class="tm"><div class="tt">Predict</div><div class="ts">Original · Mind Extract (EP) · Dear Deer Productions · SC: &quot;Predictable&quot; &middot; 11 Apr 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/mind-extract-single/1800232118" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/mind-extract-single/1800232118" target="_blank" rel="noopener" aria-label="Play Dance Before">34</a><div class="tm"><div class="tt">Dance Before</div><div class="ts">Original · Mind Extract (EP) · Dear Deer Productions &middot; 11 Apr 2025</div></div><a class="tp" href="https://music.apple.com/gb/album/mind-extract-single/1800232118" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://www.beatport.com/release/penda-various-001/5056624" target="_blank" rel="noopener" aria-label="Play Don&#x27;t Press">35</a><div class="tm"><div class="tt">Don&#x27;t Press</div><div class="ts">Original Mix · Penda Various 001 (Comp.) · PENDA RECORDS · Various Artists compilation &middot; 7 Apr 2025</div></div><a class="tp" href="https://www.beatport.com/release/penda-various-001/5056624" target="_blank" rel="noopener">Beatport ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/tell-me-single/1693257637" target="_blank" rel="noopener" aria-label="Play Tell Me">36</a><div class="tm"><div class="tt">Tell Me</div><div class="ts">Orig. / Ext. / Radio Edit · Tell Me (Single, 3 vers.) · Purple Projexts Records · Martyn Long, Pete Caldera &amp; Arron Whall &middot; 17 Jun 2023 (Radio: 2024)</div></div><a class="tp" href="https://music.apple.com/gb/album/tell-me-single/1693257637" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/darkness-single/697890177" target="_blank" rel="noopener" aria-label="Play Jackson The Guter">37</a><div class="tm"><div class="tt">Jackson The Guter</div><div class="ts">Original · Darkness EP (EP) · Mighty Moog Records &middot; 1 Oct 2013</div></div><a class="tp" href="https://music.apple.com/gb/album/darkness-single/697890177" target="_blank" rel="noopener">Apple ↗</a></div>
+<div class="tr"><a class="tn" href="https://music.apple.com/gb/album/darkness-single/697890177" target="_blank" rel="noopener" aria-label="Play Darkness">38</a><div class="tm"><div class="tt">Darkness</div><div class="ts">Original · Darkness EP (EP) · Mighty Moog Records &middot; 1 Oct 2013</div></div><a class="tp" href="https://music.apple.com/gb/album/darkness-single/697890177" target="_blank" rel="noopener">Apple ↗</a></div>
+  </div>
+  <div class="dfoot">AVAILABLE: BEATPORT / SPOTIFY / APPLE MUSIC / TRAXSOURCE / DEEZER / SOUNDCLOUD &bull; Catalogue numbers not shown on store pages; unreleased demos excluded. &nbsp; CONTACT: <a href="mailto:arronwhallmusic@gmail.com">ARRONWHALLMUSIC@GMAIL.COM</a></div>
+
+  <div class="card sccard">
+    <div class="sec" style="margin-bottom:10px">SoundCloud Live Sets &amp; Radio Mixes &mdash; Tap any mix to play inline</div>
+    <div class="embed" style="margin-bottom:10px"><iframe id="sc-main-player" title="SoundCloud player: Live @ FOMO Baku ± Eleven" width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2188552147&color=%23d7ff43&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false"></iframe></div>
+    <button type="button" class="scrow sc-active" data-sc-id="2188552147" data-sc-name="Live @ FOMO Baku &plusmn; Eleven" style="width:100%;text-align:left;cursor:pointer;font-family:inherit"><span class="pi"><span class="tri"></span></span><span class="sx"><span class="nm">Live @ FOMO Baku &plusmn; Eleven</span><span class="ur">soundcloud.com/arron-whall/live-fomo-baku-eleven</span></span><span class="tp sc-badge">PLAYING</span></button>
+    <button type="button" class="scrow" data-sc-id="2147921181" data-sc-name="Live @ Armin Van Buurn - 2025" style="width:100%;text-align:left;cursor:pointer;font-family:inherit"><span class="pi"><span class="tri"></span></span><span class="sx"><span class="nm">Live @ Armin Van Buurn - 2025</span><span class="ur">soundcloud.com/arron-whall/live-amin-van-buurn-2025</span></span><span class="tp sc-badge">PLAY INLINE</span></button>
+    <button type="button" class="scrow" data-sc-id="2030175464" data-sc-name="Live In Hive" style="width:100%;text-align:left;cursor:pointer;font-family:inherit"><span class="pi"><span class="tri"></span></span><span class="sx"><span class="nm">Live In Hive</span><span class="ur">soundcloud.com/arron-whall/live-in-hive</span></span><span class="tp sc-badge">PLAY INLINE</span></button>
+    <button type="button" class="scrow" data-sc-id="2167493115" data-sc-name="Trip Mix" style="width:100%;text-align:left;cursor:pointer;font-family:inherit"><span class="pi"><span class="tri"></span></span><span class="sx"><span class="nm">Trip Mix</span><span class="ur">soundcloud.com/arron-whall/trip-mix</span></span><span class="tp sc-badge">PLAY INLINE</span></button>
+    <button type="button" class="scrow" data-sc-id="2113812558" data-sc-name="Mix Minds : 01" style="width:100%;text-align:left;cursor:pointer;font-family:inherit"><span class="pi"><span class="tri"></span></span><span class="sx"><span class="nm">Mix Minds : 01</span><span class="ur">soundcloud.com/arron-whall/mix-minds</span></span><span class="tp sc-badge">PLAY INLINE</span></button>
+    <button type="button" class="scrow" data-sc-id="2284059794" data-sc-name="NYT Addict 001" style="width:100%;text-align:left;cursor:pointer;font-family:inherit"><span class="pi"><span class="tri"></span></span><span class="sx"><span class="nm">NYT Addict 001</span><span class="ur">soundcloud.com/arron-whall/nyt-addict-001</span></span><span class="tp sc-badge">PLAY INLINE</span></button>
+    <button type="button" class="scrow" data-sc-id="2116372383" data-sc-name="Episode #012 &mdash; Photonic Music Radio - Arron Whall" style="width:100%;text-align:left;cursor:pointer;font-family:inherit"><span class="pi"><span class="tri"></span></span><span class="sx"><span class="nm">Episode #012 &mdash; Photonic Music Radio - Arron Whall</span><span class="ur">soundcloud.com/photonic_music/episode-012-photonic-music-radio-arron-whall</span></span><span class="tp sc-badge">PLAY INLINE</span></button>
+  </div>
+  <style>
+    .scrow.sc-active { border-color: #d7ff43 !important; background: rgba(215,255,67,0.08) !important; }
+    .scrow.sc-active .sc-badge { background: #d7ff43 !important; color: #080808 !important; font-weight: 700; }
+  </style>
+  <script>
+    (function(){
+      var ifr = document.getElementById("sc-main-player");
+      var btns = document.querySelectorAll(".sccard button.scrow[data-sc-id]");
+      if (!ifr || !btns.length) return;
+      btns.forEach(function(btn){
+        btn.addEventListener("click", function(){
+          var id = btn.getAttribute("data-sc-id");
+          var nm = btn.getAttribute("data-sc-name") || "SoundCloud Mix";
+          ifr.title = "SoundCloud player: " + nm;
+          ifr.src = "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/" + id + "&color=%23d7ff43&auto_play=true&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false";
+          btns.forEach(function(b){
+            b.classList.remove("sc-active");
+            var bd = b.querySelector(".sc-badge");
+            if (bd) bd.textContent = "PLAY INLINE";
+          });
+          btn.classList.add("sc-active");
+          var ab = btn.querySelector(".sc-badge");
+          if (ab) ab.textContent = "PLAYING";
+        });
+      });
+    })();
+  </script>
+</section>
+
+<!-- 5 LIVE MIX + SOLOMON -->
+<section id="live">
+  <div class="eyebrow">Live Audio &amp; Video</div>
+  <h2>Live Mix<span class="sl">/</span>Solomun Clips</h2>
+  <div class="sub">Featured YouTube live set, SoundCloud mixes, and verified DJ Solomun video support.</div>
+  <div style="position:relative;border-radius:12px;overflow:hidden;border:1px solid #262626;background:#0e0e0e">
+    <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden">
+      <iframe id="yt-main-player" title="Arron Whall Live @ Hive 2025" src="https://www.youtube.com/embed/Kq57Fp9aLq0?rel=0&modestbranding=1" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px">
+    <span class="promo">Featured YouTube live set &middot; Plays inline (no redirect)</span>
+    <a class="dl " style="position:static;display:inline-block" href="downloads/PROMO_ONLY_Arron_Whall_Live_Hive_2025_Thumbnail.jpg" download="PROMO_ONLY_Arron_Whall_Live_Hive_2025_Thumbnail.jpg">&#8595; Download Promo Thumbnail</a>
+  </div>
+  <div class="ytinfo">Upload Date: 14 Feb 2025 &bull; Duration: 1:09:55 &bull; 150 views (as of 18 Dec 2026)<br>Channel: <a href="https://www.youtube.com/@ArronWhall" target="_blank" rel="noopener">Arron Whall</a> (featured YouTube link on <a href="https://linktr.ee/Arronwhall" target="_blank" rel="noopener">Linktree</a>) &bull; Watch: <a href="https://www.youtube.com/watch?v=Kq57Fp9aLq0" target="_blank" rel="noopener">https://www.youtube.com/watch?v=Kq57Fp9aLq0</a></div>
+
+  <div class="bp-after-yt" style="margin-top:26px">
+  <div class="feat">
+    <a class="outnow" href="https://www.beatport.com/release/road-to-clee/7575970" target="_blank" rel="noopener"><img src="assets/ELH18299.jpg" alt="Arron Whall DJ set"><div class="ot"><b>OUT NOW</b><span>Road to Clee (EP)</span><em>All I Wanna Do &middot; Don't Let &middot; Fire Soul &middot; Nocturna Label</em></div></a>
+    <div class="card player">
+      <div class="ph-lbl"><span class="sec">Beatport &middot; Road to Clee (EP)</span><a href="https://www.beatport.com/release/road-to-clee/7575970" target="_blank" rel="noopener">Open on Beatport &#8599;</a></div>
+      <div class="embed"><iframe title="Beatport player: Road to Clee (EP)" src="https://embed.beatport.com/?id=7565839&type=release" height="330" loading="eager" allow="autoplay; encrypted-media"></iframe></div>
+    </div>
+  </div>
+  </div>
+
+  <div class="card sol" id="solomon">
+    <div class="sec">Verified DJ Solomun support</div>
+    <h3>Solomon supporting my new tracks</h3>
+    <div class="vsub">SUPPORTED TRACKS: PUT THE DROP &bull; TELL ME &bull; ALL I WANNA DO &bull; BUZZING (ID)</div>
+    <div class="vsub" style="margin-top:14px">SOLOMUN LIVE VIDEO CLIPS (PLAY INLINE)</div>
+    <div class="solgrid sol3">
+      <div class="solcard">
+        <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" data-file="PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" data-kind="videos" data-alt="Solomun Support Clip 01" data-video="1" aria-label="Play Solomun Support Clip 01"><img src="assets/solomun_clip_01.jpg" alt="Solomun Support Clip 01"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" download="PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
+      </div>
+      <div class="solcard">
+        <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_02.mp4" data-file="PROMO_ONLY_Arron_Whall_Solomun_Support_02.mp4" data-kind="videos" data-alt="Solomun Support Clip 02" data-video="1" aria-label="Play Solomun Support Clip 02"><img src="assets/solomun_clip_02.jpg" alt="Solomun Support Clip 02"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_02.mp4" download="PROMO_ONLY_Arron_Whall_Solomun_Support_02.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
+      </div>
+      <div class="solcard">
+        <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_03.mp4" data-file="PROMO_ONLY_Arron_Whall_Solomun_Support_03.mp4" data-kind="videos" data-alt="Solomun Support Clip 03" data-video="1" aria-label="Play Solomun Support Clip 03"><img src="assets/solomun_clip_03.jpg" alt="Solomun Support Clip 03"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_03.mp4" download="PROMO_ONLY_Arron_Whall_Solomun_Support_03.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
+      </div>
+    </div>
+    <div class="vsub" style="margin-top:18px">UPLOADED DJ SUPPORT CLIPS &mdash; MAGDALENA &amp; PEREDEL (PLAY INLINE)</div>
+    <div class="solgrid">
+      <div class="solcard">
+        <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Magdalena_Support.mp4" data-file="PROMO_ONLY_Arron_Whall_Magdalena_Support.mp4" data-kind="videos" data-alt="Magdalena playing Arron Whall live" data-video="1" aria-label="Play Magdalena support video"><img src="assets/support_magdalena.jpg" alt="Magdalena playing Arron Whall live"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Magdalena_Support.mp4" download="PROMO_ONLY_Arron_Whall_Magdalena_Support.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
+      </div>
+      <div class="solcard">
+        <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Peredel_Support.mp4" data-file="PROMO_ONLY_Arron_Whall_Peredel_Support.mp4" data-kind="videos" data-alt="Peredel playing Arron Whall live" data-video="1" aria-label="Play Peredel support video"><img src="assets/support_peredel.jpg" alt="Peredel playing Arron Whall live"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Peredel_Support.mp4" download="PROMO_ONLY_Arron_Whall_Peredel_Support.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
+      </div>
+    </div>
+    <div class="promo" style="margin-top:12px">Support clips &middot; For promotional use only</div>
+  </div>
+</section>
+
+<!-- 6 PRESS PHOTOS + VIDEOS -->
+<section id="photos">
+  <div class="eyebrow">Downloadable Press &amp; Promo Media</div>
+  <h2>Press Photos<span class="sl">/</span>Live Videos</h2>
+  <div class="galbar"><span class="promo">Press images &middot; For promotional use only</span><a href="https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A" target="_blank" rel="noopener">Open full image collection on Google Drive &#8599;</a></div>
+  <div class="grid2">
+    <div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_01.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_01.jpg" data-kind="images" data-alt="Studio portrait 01" aria-label="Open Studio portrait 01"><img src="assets/studio_01.jpg" alt="Studio portrait 01" style="object-position:50% 25%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_01.jpg" download="PROMO_ONLY_Arron_Whall_Studio_01.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_01.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+<div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_02.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_02.jpg" data-kind="images" data-alt="Studio portrait 02" aria-label="Open Studio portrait 02"><img src="assets/studio_02.jpg" alt="Studio portrait 02" style="object-position:50% 25%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_02.jpg" download="PROMO_ONLY_Arron_Whall_Studio_02.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_02.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+<div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_03.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_03.jpg" data-kind="images" data-alt="Studio portrait 03" aria-label="Open Studio portrait 03"><img src="assets/studio_03.jpg" alt="Studio portrait 03" style="object-position:50% 25%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_03.jpg" download="PROMO_ONLY_Arron_Whall_Studio_03.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_03.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+<div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_04.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_04.jpg" data-kind="images" data-alt="Studio portrait 04" aria-label="Open Studio portrait 04"><img src="assets/studio_04.jpg" alt="Studio portrait 04" style="object-position:50% 25%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_04.jpg" download="PROMO_ONLY_Arron_Whall_Studio_04.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_04.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+<div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_05.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_05.jpg" data-kind="images" data-alt="Studio portrait 05" aria-label="Open Studio portrait 05"><img src="assets/studio_05.jpg" alt="Studio portrait 05" style="object-position:50% 25%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_05.jpg" download="PROMO_ONLY_Arron_Whall_Studio_05.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_05.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+<div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_06.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_06.jpg" data-kind="images" data-alt="Studio portrait 06" aria-label="Open Studio portrait 06"><img src="assets/studio_06.jpg" alt="Studio portrait 06" style="object-position:50% 22%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_06.jpg" download="PROMO_ONLY_Arron_Whall_Studio_06.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_06.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+<div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_07.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_07.jpg" data-kind="images" data-alt="Studio portrait 07" aria-label="Open Studio portrait 07"><img src="assets/studio_07.jpg" alt="Studio portrait 07" style="object-position:50% 22%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_07.jpg" download="PROMO_ONLY_Arron_Whall_Studio_07.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_07.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+<div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_08.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_08.jpg" data-kind="images" data-alt="Studio portrait 08" aria-label="Open Studio portrait 08"><img src="assets/studio_08.jpg" alt="Studio portrait 08" style="object-position:50% 22%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_08.jpg" download="PROMO_ONLY_Arron_Whall_Studio_08.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_08.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+  </div>
+  <div class="tapnote">Tap any image to preview or download the full-size file. <a href="https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A" target="_blank" rel="noopener">Open the full high-resolution Google Drive collection &mdash; no sign-in required.</a></div>
+  <div class="mdesc"><p>8 high-resolution uploaded studio portraits (print &amp; flyer ready, clean non-DJ promotional shots). <a href="https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A" target="_blank" rel="noopener">OPEN FULL HIGH-RES IMAGE COLLECTION &#8599;</a></p></div>
+
+
+  <div class="galbar" style="margin-top:34px"><span class="promo">Live DJ videos (4 uploaded clips) &middot; For promotional use only</span></div>
+  <div class="vgrid">
+    <div class="vcard"><div class="ph vid djclip"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Live_DJ_Clip_01.mp4" data-file="PROMO_ONLY_Arron_Whall_Live_DJ_Clip_01.mp4" data-kind="videos" data-alt="LIVE DJ CLIP 01" data-video="1" aria-label="Play LIVE DJ CLIP 01"><img src="assets/dj_clip_01.jpg" alt="LIVE DJ CLIP 01"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Live_DJ_Clip_01.mp4" download="PROMO_ONLY_Arron_Whall_Live_DJ_Clip_01.mp4" aria-label="Download PROMO_ONLY_Arron_Whall_Live_DJ_Clip_01.mp4" title="Download full-res (For promotional use only)">&#8595; Download</a></div><div class="vcap">LIVE DJ CLIP 01</div></div>
+    <div class="vcard"><div class="ph vid djclip"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Live_DJ_Clip_02.mp4" data-file="PROMO_ONLY_Arron_Whall_Live_DJ_Clip_02.mp4" data-kind="videos" data-alt="LIVE DJ CLIP 02" data-video="1" aria-label="Play LIVE DJ CLIP 02"><img src="assets/dj_clip_02.jpg" alt="LIVE DJ CLIP 02"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Live_DJ_Clip_02.mp4" download="PROMO_ONLY_Arron_Whall_Live_DJ_Clip_02.mp4" aria-label="Download PROMO_ONLY_Arron_Whall_Live_DJ_Clip_02.mp4" title="Download full-res (For promotional use only)">&#8595; Download</a></div><div class="vcap">LIVE DJ CLIP 02</div></div>
+    <div class="vcard"><div class="ph vid djclip"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Live_DJ_Clip_03.mp4" data-file="PROMO_ONLY_Arron_Whall_Live_DJ_Clip_03.mp4" data-kind="videos" data-alt="LIVE DJ CLIP 03" data-video="1" aria-label="Play LIVE DJ CLIP 03"><img src="assets/dj_clip_03.jpg" alt="LIVE DJ CLIP 03"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Live_DJ_Clip_03.mp4" download="PROMO_ONLY_Arron_Whall_Live_DJ_Clip_03.mp4" aria-label="Download PROMO_ONLY_Arron_Whall_Live_DJ_Clip_03.mp4" title="Download full-res (For promotional use only)">&#8595; Download</a></div><div class="vcap">LIVE DJ CLIP 03</div></div>
+    <div class="vcard"><div class="ph vid djclip"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Live_DJ_Clip_04.mp4" data-file="PROMO_ONLY_Arron_Whall_Live_DJ_Clip_04.mp4" data-kind="videos" data-alt="LIVE DJ CLIP 04" data-video="1" aria-label="Play LIVE DJ CLIP 04"><img src="assets/dj_clip_04.jpg" alt="LIVE DJ CLIP 04"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Live_DJ_Clip_04.mp4" download="PROMO_ONLY_Arron_Whall_Live_DJ_Clip_04.mp4" aria-label="Download PROMO_ONLY_Arron_Whall_Live_DJ_Clip_04.mp4" title="Download full-res (For promotional use only)">&#8595; Download</a></div><div class="vcap">LIVE DJ CLIP 04</div></div>
+  </div>
+  <div class="tapnote">Tap any video thumbnail to play inline in the gallery, or use Download to save the promotional file.</div>
+</section>
+
+<!-- 7 GIGS, SOCIALS, RIDER -->
+<section id="gigs">
+  <div class="eyebrow">Live History &amp; Channels</div>
+  <h2>Past Gigs<span class="sl">/</span>Social Links</h2>
+  <div class="sub">Selected past performances and all verified audio, streaming, and social profiles.</div>
+  <div class="card gigs">
+    <div class="sec" style="margin-bottom:4px">Past Gigs</div>
+    <div class="gig hd"><span>DATE</span><span>EVENT</span><span style="text-align:right">LOCATION</span></div>
+    <div class="gig"><span class="gd">13 Dec 2026</span><span class="ge">Ti&euml;sto</span><span class="gl">Birmingham</span></div>
+<div class="gig"><span class="gd">24 Oct 2026</span><span class="ge">FOMO</span><span class="gl">Baku</span></div>
+<div class="gig"><span class="gd">16 Oct 2026</span><span class="ge">Eric Prydz</span><span class="gl">Birmingham</span></div>
+<div class="gig"><span class="gd">30 Aug 2026</span><span class="ge">Glitch</span><span class="gl">Cleethorpes</span></div>
+<div class="gig"><span class="gd">22 Aug 2026</span><span class="ge">YOLO Beach</span><span class="gl">Baku</span></div>
+<div class="gig"><span class="gd">30 May 2026</span><span class="ge">Glitch</span><span class="gl">Cleethorpes</span></div>
+<div class="gig"><span class="gd">28 Feb 2026</span><span class="ge">Glitch</span><span class="gl">Cleethorpes</span></div>
+  </div>
+  <div class="chips3">
+    <a href="https://soundcloud.com/arron-whall" target="_blank" rel="noopener"><b>SOUNDCLOUD</b><span>soundcloud.com/arron-whall</span></a>
+    <a href="https://www.youtube.com/watch?v=Kq57Fp9aLq0" target="_blank" rel="noopener"><b>YOUTUBE LIVE MIX</b><span>Live @ Hive 2025 (1:09:55)</span></a>
+    <a href="mailto:arronwhallmusic@gmail.com"><b>BOOKINGS</b><span>arronwhallmusic@gmail.com</span></a>
+  </div>
+  <div class="card soc" id="socials">
+    <div class="sec">Social Media &amp; Links <span style="color:#7d828a;letter-spacing:.1em">&middot; PLATFORM / HANDLE / VERIFIED LINK</span></div>
+    <div class="soc3"><a class="sc3" href="https://soundcloud.com/arron-whall" target="_blank" rel="noopener"><b>SoundCloud (Primary)</b><span>Arron Whall</span><em>soundcloud.com/arron-whall &#8599;</em></a>
+<a class="sc3" href="https://soundcloud.com/arronwhall" target="_blank" rel="noopener"><b>SoundCloud (Secondary)</b><span>Arron Whall</span><em>soundcloud.com/arronwhall &#8599;</em></a>
+<a class="sc3" href="https://www.youtube.com/@ArronWhall" target="_blank" rel="noopener"><b>YouTube</b><span>@ArronWhall</span><em>youtube.com/@ArronWhall &#8599;</em></a>
+<a class="sc3" href="https://www.instagram.com/arronwhalll/" target="_blank" rel="noopener"><b>Instagram</b><span>@arronwhalll</span><em>instagram.com/arronwhalll/ &#8599;</em></a>
+<a class="sc3" href="https://www.beatport.com/artist/arron-whall/354358" target="_blank" rel="noopener"><b>Beatport</b><span>Arron Whall</span><em>beatport.com/artist/arron-whall/354358 &#8599;</em></a>
+<a class="sc3" href="https://open.spotify.com/artist/1MrkWEp9PItkoOgcUWonC3" target="_blank" rel="noopener"><b>Spotify</b><span>Arron Whall</span><em>open.spotify.com/artist/1MrkWEp9PItkoOgcUWonC3 &#8599;</em></a>
+<a class="sc3" href="https://music.apple.com/gb/artist/arron-whall/697890178" target="_blank" rel="noopener"><b>Apple Music</b><span>Arron Whall</span><em>music.apple.com/gb/artist/arron-whall/697890178 &#8599;</em></a>
+<a class="sc3" href="https://www.traxsource.com/artist/148517/arron-whall" target="_blank" rel="noopener"><b>Traxsource</b><span>ARRON WHALL</span><em>traxsource.com/artist/148517/arron-whall &#8599;</em></a>
+<a class="sc3" href="https://www.deezer.com/en/artist/5240704" target="_blank" rel="noopener"><b>Deezer</b><span>Arron Whall</span><em>deezer.com/en/artist/5240704 &#8599;</em></a>
+<a class="sc3" href="https://www.tiktok.com/@arronwhall" target="_blank" rel="noopener"><b>TikTok</b><span>@arronwhall</span><em>tiktok.com/@arronwhall &#8599;</em></a>
+<a class="sc3" href="https://www.facebook.com/arron.whall" target="_blank" rel="noopener"><b>Facebook</b><span>@arron.whall</span><em>facebook.com/arron.whall &#8599;</em></a>
+<a class="sc3" href="https://linktr.ee/Arronwhall" target="_blank" rel="noopener"><b>Linktree</b><span>@Arronwhall</span><em>linktr.ee/Arronwhall &#8599;</em></a>
+<a class="sc3" href="https://presk.it/arronwhall" target="_blank" rel="noopener"><b>Presk.it</b><span>Arron Whall</span><em>presk.it/arronwhall &#8599;</em></a></div>
+  </div>
+  <div class="card rider" id="rider">
+    <div class="eyebrow">Performance Requirements</div>
+    <h3>Technical Rider</h3>
+    <div class="rnote">Please ensure all equipment is installed, tested and fully operational before artist arrival.</div>
+    <div class="rgrid">
+      <div class="rc"><b>DJ EQUIPMENT</b><div>&bull; 4 x Pioneer CDJ-3000 players<br>&bull; 1 x Pioneer DJM-V10 mixer<br>&bull; All CDJs network-linked and tested<br>&bull; Digital + analogue audio connections<br>&bull; Equipment fully operational before artist arrival</div></div>
+      <div class="rc"><b>DJ BOOTH</b><div>&bull; Solid, stable professional DJ booth<br>&bull; Equipment positioned comfortably at approximately waist height<br>&bull; Adequate working space around mixer and players<br>&bull; No drinks placed next to DJ equipment</div></div>
+      <div class="rc"><b>MONITORING</b><div>&bull; 2 x high-quality booth monitors<br>&bull; One positioned left and one right of DJ<br>&bull; Monitors approximately ear height<br>&bull; Booth level independently controllable from mixer</div></div>
+      <div class="rc"><b>SOUND</b><div>&bull; Professional club PA appropriate for venue capacity<br>&bull; Full-range system with adequate sub-bass<br>&bull; System tested and operational before performance<br>&bull; No sound-system adjustments during performance without consultation</div></div>
+    </div>
+    <div class="rcon">TECHNICAL CONTACT: <a href="mailto:arronwhallmusic@gmail.com">ARRONWHALLMUSIC@GMAIL.COM</a> / <a href="tel:+447841625618">+44 (0)7841 625618</a></div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<div class="book" id="booking">
+  <h3>Booking</h3>
+  <span class="bl">BOOKINGS &amp; PRESS ASSETS</span>
+  <a class="em" href="mailto:arronwhallmusic@gmail.com">ARRONWHALLMUSIC@GMAIL.COM</a><br>
+  <a class="tel" href="tel:+447841625618">+44 (0)7841 625618</a>
+  <a class="bbtn" href="mailto:arronwhallmusic@gmail.com?subject=Booking%20Enquiry%20%E2%80%94%20Arron%20Whall">Book Arron Whall</a>
+</div>
+<footer><span>ARRON WHALL / DJ + PRODUCER</span><span>PRESS KIT</span></footer>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Media preview">
+  <button type="button" class="lbclose" id="lbclose" aria-label="Close">&times;</button>
+  <div class="lbbox">
+    <div class="lbmedia" id="lbmedia"></div>
+    <div class="lbcap" id="lbcap"></div>
+    <div class="lbpromo">For promotional use only</div>
+    <div class="lbacts">
+      <a class="d" id="lbdl" href="downloads/PROMO_ONLY_Arron_Whall_Studio_01.jpg" download="PROMO_ONLY_Arron_Whall_Studio_01.jpg">&#8595; Download Full-Res</a>
+      <a class="g" id="lbg" href="https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A" target="_blank" rel="noopener">Open full Google Drive collection &#8599;</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var lb=document.getElementById('lb'), media=document.getElementById('lbmedia'), cap=document.getElementById('lbcap'), dl=document.getElementById('lbdl'), g=document.getElementById('lbg');
+  var IMG='https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A', VID='https://drive.google.com/drive/folders/1LjrO7ftFF5kwrHZiWzTiytEiVI4Xv6IC';
+  function open(b){
+    var full=b.getAttribute('data-full'), file=b.getAttribute('data-file'), kind=b.getAttribute('data-kind'), alt=b.getAttribute('data-alt')||'';
+    media.innerHTML='';
+    if(b.getAttribute('data-video')){ var v=document.createElement('video'); v.src=full; v.controls=true; v.playsInline=true; v.preload='metadata'; var im=b.querySelector('img'); if(im) v.poster=im.src; media.appendChild(v); }
+    else { var i=document.createElement('img'); i.src=full; i.alt=alt; media.appendChild(i); }
+    cap.textContent=alt+' \u00b7 '+file;
+    dl.href=full; dl.setAttribute('download', file);
+    g.href = kind==='videos' ? VID : IMG;
+    g.textContent = kind==='videos' ? 'Open full Google Drive video collection \u2197' : 'Open full Google Drive image collection \u2197';
+    lb.classList.add('open'); document.body.style.overflow='hidden';
+  }
+  function close(){ lb.classList.remove('open'); media.innerHTML=''; document.body.style.overflow=''; }
+  document.querySelectorAll('.phbtn').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); open(b); }); });
+  document.getElementById('lbclose').addEventListener('click', close);
+  lb.addEventListener('click', function(e){ if(e.target===lb) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+</body></html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="ab5998bb-af42-45b8-98ec-187c8f07c164" data-app-host="app.netlify.com" data-account-tier="free"></script>

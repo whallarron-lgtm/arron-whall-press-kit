@@ -300,18 +300,19 @@ html,body{overflow-x:hidden;max-width:100%}
 @media (max-width:640px){.solgrid.sol3{grid-template-columns:1fr}}
 
 
-/* Fix Solomun + Magdalena/Peredel grid containment on desktop & mobile */
-#solomon .solgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%}
-#solomon .solgrid.sol3{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+
+/* Fix Solomun lead + 2x2 grid & Studio 09 (v2) */
+#solomon .solgrid.sol-lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%}
 #solomon .solcard{min-width:0;width:100%}
+#solomon .solcard.lead{grid-column:1 / -1}
 #solomon .solcard .ph.vid{aspect-ratio:auto!important;width:100%!important;height:175px;max-height:185px;overflow:hidden;border-radius:10px;position:relative;border:1px solid #262626;background:#0e0e0e}
+#solomon .solcard.lead .ph.vid{height:230px;max-height:245px}
 #solomon .solcard .ph.vid .phbtn{width:100%;height:100%;display:block;padding:0;border:0;background:transparent}
 #solomon .solcard .ph.vid img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
 @media (max-width:640px){
-  #solomon .solgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  #solomon .solgrid.sol3{grid-template-columns:1fr;gap:10px}
+  #solomon .solgrid.sol-lead{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   #solomon .solcard .ph.vid{height:135px;max-height:145px}
-  #solomon .solgrid.sol3 .solcard .ph.vid{height:165px;max-height:175px}
+  #solomon .solcard.lead .ph.vid{height:180px;max-height:190px}
 }
 </style>  <meta name="description" content="Official DJ Press Kit for Arron Whall — UK-based Indie Dance, Tech House & Hypnotic Melodic Techno artist." />
   <meta property="og:title" content="Arron Whall — Official DJ Press Kit" />
@@ -533,10 +534,10 @@ html,body{overflow-x:hidden;max-width:100%}
     <div class="sec">Verified DJ Solomun support</div>
     <h3>Solomon supporting my new tracks</h3>
     <div class="vsub">SUPPORTED TRACKS: PUT THE DROP &bull; TELL ME &bull; ALL I WANNA DO &bull; BUZZING (ID)</div>
-    <div class="vsub" style="margin-top:14px">SOLOMUN LIVE VIDEO CLIPS (PLAY INLINE)</div>
-    <div class="solgrid sol3">
-      <div class="solcard">
-        <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" data-file="PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" data-kind="videos" data-alt="Solomun Support Clip 01" data-video="1" aria-label="Play Solomun Support Clip 01"><img src="assets/solomun_clip_01.jpg" alt="Solomun Support Clip 01"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" download="PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
+    <div class="vsub" style="margin-top:14px">SOLOMUN, MAGDALENA &amp; PEREDEL SUPPORT CLIPS (PLAY INLINE)</div>
+    <div class="solgrid sol-lead">
+      <div class="solcard lead">
+        <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" data-file="PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" data-kind="videos" data-alt="Solomun Support Clip 01" data-video="1" aria-label="Play Solomun Support Clip 01"><img src="assets/solomun_clip_01.jpg" alt="Solomun Support Clip 01"></button><span class="play"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" download="PROMO_ONLY_Arron_Whall_Solomun_Support_01.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
       </div>
       <div class="solcard">
         <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_02.mp4" data-file="PROMO_ONLY_Arron_Whall_Solomun_Support_02.mp4" data-kind="videos" data-alt="Solomun Support Clip 02" data-video="1" aria-label="Play Solomun Support Clip 02"><img src="assets/solomun_clip_02.jpg" alt="Solomun Support Clip 02"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_02.mp4" download="PROMO_ONLY_Arron_Whall_Solomun_Support_02.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
@@ -544,9 +545,6 @@ html,body{overflow-x:hidden;max-width:100%}
       <div class="solcard">
         <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_03.mp4" data-file="PROMO_ONLY_Arron_Whall_Solomun_Support_03.mp4" data-kind="videos" data-alt="Solomun Support Clip 03" data-video="1" aria-label="Play Solomun Support Clip 03"><img src="assets/solomun_clip_03.jpg" alt="Solomun Support Clip 03"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Solomun_Support_03.mp4" download="PROMO_ONLY_Arron_Whall_Solomun_Support_03.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
       </div>
-    </div>
-    <div class="vsub" style="margin-top:18px">UPLOADED DJ SUPPORT CLIPS &mdash; MAGDALENA &amp; PEREDEL (PLAY INLINE)</div>
-    <div class="solgrid">
       <div class="solcard">
         <div class="ph vid"><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Magdalena_Support.mp4" data-file="PROMO_ONLY_Arron_Whall_Magdalena_Support.mp4" data-kind="videos" data-alt="Magdalena playing Arron Whall live" data-video="1" aria-label="Play Magdalena support video"><img src="assets/support_magdalena.jpg" alt="Magdalena playing Arron Whall live"></button><span class="play sm"></span><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Magdalena_Support.mp4" download="PROMO_ONLY_Arron_Whall_Magdalena_Support.mp4" title="Download (For promotional use only)">&#8595; Download</a></div>
       </div>
@@ -572,9 +570,10 @@ html,body{overflow-x:hidden;max-width:100%}
 <div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_06.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_06.jpg" data-kind="images" data-alt="Studio portrait 06" aria-label="Open Studio portrait 06"><img src="assets/studio_06.jpg" alt="Studio portrait 06" style="object-position:50% 22%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_06.jpg" download="PROMO_ONLY_Arron_Whall_Studio_06.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_06.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
 <div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_07.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_07.jpg" data-kind="images" data-alt="Studio portrait 07" aria-label="Open Studio portrait 07"><img src="assets/studio_07.jpg" alt="Studio portrait 07" style="object-position:50% 22%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_07.jpg" download="PROMO_ONLY_Arron_Whall_Studio_07.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_07.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
 <div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_08.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_08.jpg" data-kind="images" data-alt="Studio portrait 08" aria-label="Open Studio portrait 08"><img src="assets/studio_08.jpg" alt="Studio portrait 08" style="object-position:50% 22%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_08.jpg" download="PROMO_ONLY_Arron_Whall_Studio_08.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_08.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
+<div class="ph "><button type="button" class="phbtn" data-full="downloads/PROMO_ONLY_Arron_Whall_Studio_09.jpg" data-file="PROMO_ONLY_Arron_Whall_Studio_09.jpg" data-kind="images" data-alt="Studio portrait 09" aria-label="Open Studio portrait 09"><img src="assets/studio_09.jpg" alt="Studio portrait 09" style="object-position:50% 20%"></button><a class="dl " href="downloads/PROMO_ONLY_Arron_Whall_Studio_09.jpg" download="PROMO_ONLY_Arron_Whall_Studio_09.jpg" aria-label="Download PROMO_ONLY_Arron_Whall_Studio_09.jpg" title="Download full-res (For promotional use only)">&#8595; Download</a></div>
   </div>
   <div class="tapnote">Tap any image to preview or download the full-size file. <a href="https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A" target="_blank" rel="noopener">Open the full high-resolution Google Drive collection &mdash; no sign-in required.</a></div>
-  <div class="mdesc"><p>8 high-resolution uploaded studio portraits (print &amp; flyer ready, clean non-DJ promotional shots). <a href="https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A" target="_blank" rel="noopener">OPEN FULL HIGH-RES IMAGE COLLECTION &#8599;</a></p></div>
+  <div class="mdesc"><p>9 high-resolution uploaded studio portraits (print &amp; flyer ready, clean non-DJ promotional shots). <a href="https://drive.google.com/drive/folders/1F5VEVM0kNeYcBUJC2LoVYj_rY3VJ-i-A" target="_blank" rel="noopener">OPEN FULL HIGH-RES IMAGE COLLECTION &#8599;</a></p></div>
 
 
   <div class="galbar" style="margin-top:34px"><span class="promo">Live DJ videos (4 uploaded clips) &middot; For promotional use only</span></div>

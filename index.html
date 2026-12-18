@@ -299,6 +299,20 @@ html,body{overflow-x:hidden;max-width:100%}
 .solgrid.sol3{grid-template-columns:repeat(3,1fr)}
 @media (max-width:640px){.solgrid.sol3{grid-template-columns:1fr}}
 
+
+/* Fix Solomun + Magdalena/Peredel grid containment on desktop & mobile */
+#solomon .solgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:100%}
+#solomon .solgrid.sol3{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#solomon .solcard{min-width:0;width:100%}
+#solomon .solcard .ph.vid{aspect-ratio:auto!important;width:100%!important;height:175px;max-height:185px;overflow:hidden;border-radius:10px;position:relative;border:1px solid #262626;background:#0e0e0e}
+#solomon .solcard .ph.vid .phbtn{width:100%;height:100%;display:block;padding:0;border:0;background:transparent}
+#solomon .solcard .ph.vid img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+@media (max-width:640px){
+  #solomon .solgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #solomon .solgrid.sol3{grid-template-columns:1fr;gap:10px}
+  #solomon .solcard .ph.vid{height:135px;max-height:145px}
+  #solomon .solgrid.sol3 .solcard .ph.vid{height:165px;max-height:175px}
+}
 </style>  <meta name="description" content="Official DJ Press Kit for Arron Whall — UK-based Indie Dance, Tech House & Hypnotic Melodic Techno artist." />
   <meta property="og:title" content="Arron Whall — Official DJ Press Kit" />
   <meta property="og:description" content="Official DJ Press Kit for Arron Whall — Bio, Discography, Live Sets, Press Photos, Videos & Bookings." />
